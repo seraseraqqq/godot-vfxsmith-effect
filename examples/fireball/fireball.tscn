@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="SpriteFrames" path="res://examples/fireball/fireball.tres" id="1"]
+[ext_resource type="Script" path="res://addons/vfxsmith/vfxsmith_effect.gd" id="2"]
+
+[node name="fireball" type="AnimatedSprite2D"]
+texture_filter = 1
+centered = false
+offset = Vector2(-112, -28)
+sprite_frames = ExtResource("1")
+autoplay = "default"
+script = ExtResource("2")
+beats = PackedInt32Array()
+free_on_finish = false
